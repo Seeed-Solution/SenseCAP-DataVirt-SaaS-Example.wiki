@@ -55,10 +55,10 @@ let apiUrl = {
 
  assets/lang/en.js EN
 
- main.js 中可配置语言
+ main.js Configurable language in
 ```
 
-# 接口调用方式
+# Interface call mode
 ```
 
  get方式
