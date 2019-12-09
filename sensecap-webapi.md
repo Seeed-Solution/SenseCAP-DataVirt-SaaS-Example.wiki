@@ -43,6 +43,6 @@ spring.sensor.APIKey=
 
 ```
 
-![秘钥获取](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/blob/master/image/accesskey.png)
+![秘钥获取](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/blob/master/image/accesskey.jpeg)
 
 4. 如果已经正确进行上述配置，可将项目编译打包部署
