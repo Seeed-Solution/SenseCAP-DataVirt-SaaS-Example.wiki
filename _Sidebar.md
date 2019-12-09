@@ -1,6 +1,6 @@
 ## 文档
-* [sensecap-webapi](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/wiki/sensecap-webapi)
-* [sensecap-demo](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/wiki/sensecap-demo)
+* [sensecap-webapi](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/wiki/sensecap-webapi-(CN))
+* [sensecap-demo](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/wiki/sensecap-demo(CN))
 ## Document
-* [sensecap-webapi](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/wiki/sensecap-webapi)
-* [sensecap-demo](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/wiki/sensecap-demo)
+* [sensecap-webapi](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/wiki/sensecap-webapi-(EN))
+* [sensecap-demo](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/wiki/sensecap-demo(EN))
