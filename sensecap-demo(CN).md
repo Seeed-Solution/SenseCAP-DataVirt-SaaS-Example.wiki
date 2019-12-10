@@ -9,6 +9,8 @@
   > npm run dev 
 * 打包 
   >npm run build
+* 本地访问地址
+  > http://localhost:6060
 
 ![项目启动截图](https://github.com/Seeed-Solution/SenseCAP-DataVirt-SaaS-Example/blob/master/image/WechatIMG172.png)
 
